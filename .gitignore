@@ -1,0 +1,6 @@
+# Secrets et sauvegardes n8n
+.env
+.env.*
+*.tar.gz
+*backup*
+credentials*.json
