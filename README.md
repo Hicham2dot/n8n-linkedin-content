@@ -5,7 +5,7 @@ Un sujet ajouté dans Google Sheets devient, en une à deux minutes, un brouillo
 **Technologies :** n8n auto-hébergé, Docker, Gemini, Google Sheets, Google Drive, Google Docs, API REST Pixabay
 
 <!-- À AJOUTER : lien vers la vidéo de démonstration -->
-<!-- À AJOUTER : capture du workflow, par exemple ![Workflow n8n](docs/workflow.png) -->
+![Workflow n8n : de la nouvelle ligne Google Sheets au brouillon Google Docs, avec recherche d'image de secours](docs/workflow.png)
 
 ## Fonctionnement
 
